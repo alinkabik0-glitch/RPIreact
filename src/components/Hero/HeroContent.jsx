@@ -16,9 +16,9 @@ export function HeroContent({ onExploreClick }) {
 
       <div className="hero-action-row">
         <button 
+          type="button"
           className="btn-more"
           onClick={onExploreClick}
-          title="Узнать подробнее о направлениях VERDE"
         >
           Подробнее
         </button>
@@ -28,8 +28,7 @@ export function HeroContent({ onExploreClick }) {
             type="button"
             className={`color-badge-card ${activeCircle === 'amber' ? 'is-active' : ''}`}
             onClick={() => setActiveCircle(activeCircle === 'amber' ? null : 'amber')}
-            title="Палитра: Теплый янтарь"
-            aria-label="Цветовой акцент: Янтарь"
+            aria-label="Amber"
           >
             <div className="circle-sample circle-amber" />
           </button>
@@ -38,8 +37,7 @@ export function HeroContent({ onExploreClick }) {
             type="button"
             className={`color-badge-card ${activeCircle === 'green' ? 'is-active' : ''}`}
             onClick={() => setActiveCircle(activeCircle === 'green' ? null : 'green')}
-            title="Палитра: Лесной зеленый"
-            aria-label="Цветовой акцент: Зеленый"
+            aria-label="Green"
           >
             <div className="circle-sample circle-green" />
           </button>

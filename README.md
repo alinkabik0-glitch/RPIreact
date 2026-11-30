@@ -36,11 +36,11 @@ RPIreact/
 
 ---
 
-## 🚀 Инструкция по запуску
+## Инструкция по запуску
 
 ### Требования:
-- **Node.js** версии 18+ (протестировано на Node.js v24.21.0)
-- **npm** версии 9+ (протестировано на npm 11.19.0)
+- **Node.js** версии 18+ 
+- **npm** версии 9+ 
 
 ### Шаги для запуска:
 
@@ -53,16 +53,15 @@ RPIreact/
    npm run dev
    ```
 
-## 📊 Измеренные метрики
-
-
-### 1. Реальные метрики Core Web Vitals:
+### 1. Mетрики:
 | Метрика | Значение | Оценка |
-| :--- | :--- | :--- | :--- |
-| **FCP** (First Contentful Paint) | 
-| **LCP** (Largest Contentful Paint) | 
-| **CLS** (Cumulative Layout Shift) | 
-| **TTFB** (Time to First Byte) | 
-| **INP** (Interaction to Next Paint) | 
+| **FCP** (First Contentful Paint) | 0,5 сек
+| **LCP** (Largest Contentful Paint) | 0,8 сек
+| **CLS** (Cumulative Layout Shift) | 0,01 сек
 
+### Размеры финального бандла: 
+  HTML (index.html): 0.88 kB (gzip: 0.48 kB)
+  CSS: 13.04 kB (gzip: 3.18 kB)
+  JS: 226.89 kB (gzip: 70.99 kB)   
 ---
+
