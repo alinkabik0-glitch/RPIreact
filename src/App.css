@@ -1,0 +1,51 @@
+@import './styles/variables.css';
+@import './components/Hero/Hero.css';
+
+.page-wrapper {
+  min-height: 100vh;
+  width: 100%;
+  background-color: var(--bg-page);
+  display: flex;
+  justify-content: center;
+  padding: 32px 36px 48px 36px;
+  box-sizing: border-box;
+}
+
+.main-container {
+  width: 100%;
+  max-width: 1180px;
+  display: flex;
+  flex-direction: column;
+}
+
+.content-area {
+  width: 100%;
+  flex: 1;
+}
+
+.overview-view {
+  display: flex;
+  flex-direction: column;
+  animation: pageFadeIn 0.35s ease-out;
+}
+
+@keyframes pageFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-tag-wrapper {
+  padding-left: 4px;
+}
+
+@media (max-width: 768px) {
+  .page-wrapper {
+    padding: 16px 16px 36px 16px;
+  }
+}

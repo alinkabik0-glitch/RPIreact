@@ -1,0 +1,139 @@
+.navbar-container {
+  width: 100%;
+  margin-bottom: 28px;
+}
+
+.navbar-card {
+  background: var(--card-bg);
+  border-radius: var(--radius-md);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+  padding: 12px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  transition: var(--transition);
+}
+
+.navbar-brand {
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  color: var(--green-primary);
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px 0;
+  font-family: inherit;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.navbar-brand:hover {
+  transform: scale(1.02);
+  opacity: 0.9;
+}
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-link {
+  position: relative;
+  background: none;
+  border: none;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--text-dark);
+  cursor: pointer;
+  padding: 8px 4px;
+  transition: color 0.2s ease, transform 0.15s ease;
+}
+
+.nav-link:hover {
+  color: var(--green-primary);
+}
+
+.nav-link.active {
+  color: var(--green-primary);
+  font-weight: 700;
+}
+
+.active-dot {
+  position: absolute;
+  bottom: 0px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 16px;
+  height: 2.5px;
+  background: var(--green-primary);
+  border-radius: 4px;
+}
+
+.navbar-actions {
+  display: flex;
+  align-items: center;
+}
+
+.btn-select {
+  background: var(--green-primary);
+  color: var(--text-light);
+  border: none;
+  border-radius: var(--radius-sm);
+  padding: 11px 26px;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(68, 116, 85, 0.35);
+  transition: var(--transition);
+}
+
+.btn-select:hover {
+  background: var(--green-dark);
+  box-shadow: 0 6px 18px rgba(68, 116, 85, 0.45);
+  transform: translateY(-1px);
+}
+
+.btn-select:active {
+  transform: translateY(0);
+}
+
+@media (max-width: 900px) {
+  .navbar-links {
+    gap: 16px;
+    overflow-x: auto;
+    padding-bottom: 4px;
+  }
+  
+  .navbar-card {
+    padding: 12px 18px;
+  }
+}
+
+@media (max-width: 640px) {
+  .navbar-card {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 14px;
+  }
+  
+  .navbar-brand {
+    text-align: center;
+  }
+  
+  .navbar-links {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  
+  .btn-select {
+    width: 100%;
+  }
+}

@@ -1,0 +1,31 @@
+:root {
+  --font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+
+  --bg-page: #f1f4f0;
+  --green-primary: #447455;
+  --green-dark: #375f45;
+  --green-light: #eaf1ec;
+  --green-tag: #447455;
+  
+  --amber-primary: #cca04b;
+  --amber-dark: #b88d3b;
+  --amber-hover: #dbb05c;
+  
+  --text-dark: #19261c;
+  --text-muted: #647266;
+  --text-light: #ffffff;
+  
+  --card-bg: #ffffff;
+  --card-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
+  --card-shadow-hover: 0 12px 32px rgba(0, 0, 0, 0.09);
+  --green-card-shadow: 0 16px 36px rgba(68, 116, 85, 0.28);
+  --amber-btn-shadow: 0 8px 20px rgba(204, 160, 75, 0.38);
+  
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
+  --radius-xl: 34px;
+  
+  --transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
