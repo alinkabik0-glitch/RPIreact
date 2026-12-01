@@ -54,7 +54,7 @@ RPIreact/
    ```
 
 ### 1. Mетрики:
-| Метрика | Значение | Оценка |
+
 | **FCP** (First Contentful Paint) | 0,5 сек
 | **LCP** (Largest Contentful Paint) | 0,8 сек
 | **CLS** (Cumulative Layout Shift) | 0,01 сек
