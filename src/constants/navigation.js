@@ -13,7 +13,7 @@ export const SECTION_DETAILS = {
     title: 'Направления',
     description: 'Раздел в разработке.',
     items: [
-      { id: '01', title: 'Направление 1', desc: 'Краткое описание направления.' },
+      { id: '01', title: 'Направление', desc: 'Краткое описание направления.' },
     ],
   },
   programs: {
@@ -21,7 +21,7 @@ export const SECTION_DETAILS = {
     title: 'Программы',
     description: 'Раздел в разработке.',
     items: [
-      { id: '01', title: 'Программа 1', desc: 'Краткое описание программы.' },
+      { id: '01', title: 'Программа', desc: 'Краткое описание программы.' },
     ],
   },
   events: {
@@ -29,7 +29,7 @@ export const SECTION_DETAILS = {
     title: 'События',
     description: 'Раздел в разработке.',
     items: [
-      { id: '01', title: 'Событие 1', desc: 'Краткое описание события.' },
+      { id: '01', title: 'Событие', desc: 'Краткое описание события.' },
     ],
   },
   news: {
@@ -37,7 +37,7 @@ export const SECTION_DETAILS = {
     title: 'Новости',
     description: 'Раздел в разработке.',
     items: [
-      { id: '01', title: 'Новость 1', desc: 'Краткий текст новости.' },
+      { id: '01', title: 'Новость', desc: 'Краткий текст новости.' },
     ],
   },
   contacts: {
